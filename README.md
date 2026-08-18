@@ -38,12 +38,12 @@ MindTrace 的核心差异可以概括为：
 
 ## 系统架构
 
-![MindTrace 系统架构](./images/architecture.svg)
+![MindTrace 系统架构](./docs/images/architecture.svg)
 
 MindTrace 将 Web 交互、知识库 Sidecar、模型与开源能力、本地持久化解耦。当前 MVP 已完成来源处理与个人知识图谱长期记忆层；后续智能学习推荐将复用现有图谱与检索服务。
 
 ## 用户流程
 
-![MindTrace 用户流程](./images/user-flow.svg)
+![MindTrace 用户流程](./docs/images/user-flow.svg)
 
 产品以“资料摄取—知识沉淀—证据探索—目标分析—学习建议—用户确认—持续反馈”为目标闭环。当前 MVP 已完成知识沉淀与证据探索，其余部分为后续规划。
